@@ -598,6 +598,9 @@
           <button type="button" data-section="village" class="nav-tab-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-sky-900/55 hover:bg-sky-800/65 text-sky-100 border border-sky-400/40 transition">
             ⛄ Snowy Village
           </button>
+          <button type="button" data-section="escape" class="nav-tab-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-teal-900/60 text-teal-100 border border-teal-400/40">🔐 Escape Room</button>
+          <button type="button" data-section="detective" class="nav-tab-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-amber-900/60 text-amber-100 border border-amber-400/40">🔎 Detective</button>
+          <button type="button" data-section="security" class="nav-tab-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-violet-900/60 text-violet-100 border border-violet-400/40">🛡️ Security Ops</button>
           <button type="button" data-section="game" class="nav-tab-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-rose-600 hover:bg-rose-500 text-white border border-rose-400/40 transition">
             🎅 Flappy Santa
           </button>
@@ -734,8 +737,9 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mt-6">
-          <button type="button" data-jump-section="workshop" class="spring-card text-left rounded-2xl p-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 mt-6">
+          <button type="button" data-jump-section="security" class="spring-card lg:col-span-3 text-left rounded-2xl p-5"><div class="text-violet-300 text-xs font-bold uppercase">🛡️ Security Operations</div><h3 class="text-lg font-bold mt-1">Save Christmas</h3><p class="text-sm text-slate-300 mt-2">Investigate suspicious logs and stop sabotage in a six-case security shift.</p></button>
+          <button type="button" data-jump-section="workshop" class="spring-card lg:col-span-3 text-left rounded-2xl p-5">
             <div class="text-emerald-300 text-xs font-bold uppercase tracking-wider">🎄 Sleigh &amp; Factory</div>
             <h3 class="text-lg font-bold text-white mt-1">3D Globe &amp; Toys</h3>
             <p class="text-sm text-slate-300 mt-1.5">
@@ -743,7 +747,7 @@
             </p>
           </button>
 
-          <button type="button" data-jump-section="elves" class="spring-card text-left rounded-2xl p-5">
+          <button type="button" data-jump-section="elves" class="spring-card lg:col-span-3 text-left rounded-2xl p-5">
             <div class="text-cyan-300 text-xs font-bold uppercase tracking-wider">❄️ Cyber Telemetry</div>
             <h3 class="text-lg font-bold text-white mt-1">Futuristic Elf Graph</h3>
             <p class="text-sm text-slate-300 mt-1.5">
@@ -751,7 +755,7 @@
             </p>
           </button>
 
-          <button type="button" data-jump-section="assistant" class="spring-card text-left rounded-2xl p-5">
+          <button type="button" data-jump-section="assistant" class="spring-card lg:col-span-3 text-left rounded-2xl p-5">
             <div class="text-amber-300 text-xs font-bold uppercase tracking-wider">🎁 Wishes &amp; Roster</div>
             <h3 class="text-lg font-bold text-white mt-1">Gift AI &amp; Nice List</h3>
             <p class="text-sm text-slate-300 mt-1.5">
@@ -759,7 +763,7 @@
             </p>
           </button>
 
-          <button type="button" data-jump-section="village" class="spring-card text-left rounded-2xl p-5">
+          <button type="button" data-jump-section="village" class="spring-card lg:col-span-3 text-left rounded-2xl p-5">
             <div class="text-sky-300 text-xs font-bold uppercase tracking-wider">⛄ Winter Wonderland</div>
             <h3 class="text-lg font-bold text-white mt-1">Snowy Village</h3>
             <p class="text-sm text-slate-300 mt-1.5">
@@ -767,17 +771,48 @@
             </p>
           </button>
 
-          <button type="button" data-jump-section="game" class="spring-card text-left rounded-2xl p-5">
+          <button type="button" data-jump-section="game" class="spring-card lg:col-span-3 text-left rounded-2xl p-5">
             <div class="text-rose-300 text-xs font-bold uppercase tracking-wider">🛷 Holiday Arcade</div>
             <h3 class="text-lg font-bold text-white mt-1">Christmas Flappy Santa</h3>
             <p class="text-sm text-slate-300 mt-1.5">
               Fly Santa past candy-cane &amp; frost pillars, collect bonus gifts, and beat your high score.
             </p>
           </button>
+          <button type="button" data-jump-section="detective" class="spring-card text-left rounded-2xl p-5 lg:col-span-3"><div class="text-amber-300 text-xs font-bold uppercase tracking-wider">🔎 Criminal Investigation</div><h3 class="text-lg font-bold text-white mt-1">North Pole Detective</h3><p class="text-sm text-slate-300 mt-1.5">Question suspects, uncover evidence and solve the stolen Christmas plans case.</p></button>
+          <button type="button" data-jump-section="escape" class="spring-card lg:col-span-3 text-left rounded-2xl p-5"><div class="text-teal-300 text-xs font-bold uppercase">🔐 Cyber Escape Room</div><h3 class="text-lg font-bold mt-1">The Frozen Server</h3><p class="text-sm text-slate-300 mt-2">Explore the locked control room, decode clues and restore secure access.</p></button>
         </div>
       </div>
     </section>
 
+<section id="section-escape" class="hidden space-y-6"><div class="glass-panel rounded-3xl p-5 sm:p-8">
+<div class="text-xs font-bold uppercase tracking-widest text-teal-300">North Pole Cyber Lab • Escape simulation</div><h2 class="festive-title text-amber-200 mt-2">The Frozen Server</h2><p class="text-slate-300 mt-2">The control room is locked after a security incident. Restore the emergency exit controller before backup power runs out. Inspect the room, collect clues and solve three connected puzzles.</p>
+<div class="grid grid-cols-3 gap-2 my-5 text-center telemetry-mono"><div class="brass-gauge-card rounded-xl p-3"><small>TIME</small><div id="escTime" class="text-amber-300 text-xl">05:00</div></div><div class="brass-gauge-card rounded-xl p-3"><small>ATTEMPTS</small><div id="escLives" class="text-rose-300 text-xl">5</div></div><div class="brass-gauge-card rounded-xl p-3"><small>LOCKS</small><div id="escLocks" class="text-teal-300 text-xl">0/3</div></div></div>
+<button id="escStart" class="bg-amber-400 text-slate-950 rounded-xl px-5 py-3 font-bold">Enter control room</button>
+<div id="escPlay" class="hidden mt-4 grid lg:grid-cols-2 gap-5"><div><h3 class="font-bold text-amber-200 mb-3">Explore the room</h3><div class="grid grid-cols-2 gap-3" id="escObjects"></div><div class="mt-4 bg-slate-950 rounded-xl border border-teal-500/30 p-4"><h3 class="font-bold text-teal-200">Evidence notebook</h3><div id="escNotes" class="space-y-3 mt-3 text-sm"></div></div></div><div class="brass-gauge-card rounded-2xl p-4"><h3 id="escTitle" class="font-bold text-amber-200"></h3><p id="escPrompt" class="text-sm text-slate-300 my-3"></p><form id="escForm"><label for="escInput" class="text-xs text-slate-300">Enter solution</label><input id="escInput" autocomplete="off" spellcheck="false" class="w-full bg-slate-950 border border-slate-600 rounded-xl p-3 mt-1 text-white" required><button class="bg-teal-500 text-slate-950 rounded-xl px-4 py-3 font-bold mt-3" type="submit">Unlock</button></form><p id="escFeedback" role="status" class="mt-3 text-sm"></p></div></div><p id="escResult" role="status" class="mt-4 text-lg font-bold text-amber-200"></p><p class="mt-4 text-xs text-slate-400">Fictional offline training environment. No real systems are accessed.</p></div></section>
+<section id="section-detective" class="hidden space-y-6">
+<div class="glass-panel rounded-3xl p-5 sm:p-8">
+<div class="text-xs uppercase tracking-widest text-amber-300 font-bold">North Pole Bureau of Investigation • Confidential</div>
+<h2 class="festive-title text-amber-200 mt-2">The Stolen Christmas Plans</h2>
+<p class="text-slate-300 mt-2">At 21:40 Santa's secret sleigh plans vanished. Four elves had access. Investigate before the midnight departure. You have six investigative actions and one accusation.</p>
+<div class="grid grid-cols-3 gap-2 my-5 text-center telemetry-mono"><div class="brass-gauge-card rounded-xl p-3"><small>ACTIONS LEFT</small><div id="detMoves" class="text-amber-300 text-xl">6</div></div><div class="brass-gauge-card rounded-xl p-3"><small>CLUES</small><div id="detCount" class="text-cyan-300 text-xl">0</div></div><div class="brass-gauge-card rounded-xl p-3"><small>CASES SOLVED</small><div id="detBest" class="text-emerald-300 text-xl">0</div></div></div>
+<div id="detPlay" class="hidden"><div class="grid lg:grid-cols-2 gap-5"><div><h3 class="font-bold text-amber-200 mb-3">Suspect interviews</h3><div id="detSuspects" class="grid sm:grid-cols-2 gap-3"></div><h3 class="font-bold text-amber-200 mt-5 mb-3">Search locations</h3><div id="detPlaces" class="grid sm:grid-cols-2 gap-3"></div></div><div class="brass-gauge-card rounded-2xl p-4"><h3 class="font-bold text-amber-200">Investigator's notebook</h3><p class="text-xs text-slate-400 mt-1">Compare independent records with statements. An interview alone is not proof.</p><div id="detNotes" class="space-y-3 mt-4" aria-live="polite"></div></div></div>
+<div class="mt-5 border-t border-amber-400/25 pt-5"><h3 class="font-bold text-rose-200">File your accusation</h3><p class="text-sm text-slate-300 my-2">Select a suspect and two independent pieces of evidence that establish the false alibi and physical link.</p><div class="grid sm:grid-cols-3 gap-3"><select aria-label="Suspect" id="detAccuse" class="bg-slate-950 border border-slate-700 rounded-xl p-3"></select><select aria-label="First evidence" id="detProof1" class="bg-slate-950 border border-slate-700 rounded-xl p-3"></select><select aria-label="Second evidence" id="detProof2" class="bg-slate-950 border border-slate-700 rounded-xl p-3"></select></div><button id="detSubmit" class="mt-3 bg-rose-700 hover:bg-rose-600 rounded-xl px-5 py-3 font-bold">Submit final accusation</button></div></div>
+<div id="detResult" role="status" class="mt-4 text-slate-200 whitespace-pre-line"></div><button id="detStart" class="mt-4 bg-amber-400 text-slate-950 rounded-xl px-5 py-3 font-bold">Open case file</button>
+</div></section>
+<section id="section-security" class="hidden space-y-6">
+<div class="glass-panel rounded-3xl p-5 sm:p-8">
+<div class="text-xs font-bold tracking-widest uppercase text-violet-300">North Pole • Security Operations / Training simulation</div>
+<h2 class="festive-title text-amber-200 mt-2">Operation: Save Christmas</h2>
+<p class="text-slate-300 mt-2">Someone is sabotaging Santa's network. Investigate the evidence, identify the incident and choose the correct response. Three mistakes end your shift.</p>
+<div class="grid grid-cols-3 gap-3 my-5 text-center telemetry-mono"><div class="brass-gauge-card rounded-xl p-3"><small>CASE</small><div id="socCase" class="text-amber-300 text-xl">—</div></div><div class="brass-gauge-card rounded-xl p-3"><small>INTEGRITY</small><div id="socLives" class="text-emerald-300 text-xl">3/3</div></div><div class="brass-gauge-card rounded-xl p-3"><small>SOLVED</small><div id="socScore" class="text-cyan-300 text-xl">0</div></div></div>
+<div id="socBrief" class="text-lg font-bold text-white"></div>
+<pre id="socLogs" class="telemetry-mono whitespace-pre-wrap break-words text-xs sm:text-sm leading-relaxed bg-slate-950 border border-cyan-500/30 rounded-xl p-4 my-4 text-emerald-300"></pre>
+<div id="socQuestion" class="font-bold text-amber-200 mb-3"></div><div id="socChoices" class="grid sm:grid-cols-2 gap-3"></div>
+<p id="socFeedback" role="status" class="mt-4 text-sm text-slate-200"></p>
+<button id="socNext" type="button" class="hidden mt-4 px-5 py-3 rounded-xl bg-amber-400 text-slate-950 font-bold">Next case →</button>
+<button id="socStart" type="button" class="mt-4 px-5 py-3 rounded-xl bg-violet-600 text-white font-bold">Start new shift</button>
+<p class="mt-4 text-xs text-slate-400">All logs and systems are fictional. No real network access. Best shift: <span id="socBest">0</span>/6.</p>
+</div></section>
     <!-- 3D Globe & Toy Assembly Lines View -->
     <section id="section-workshop" class="hidden space-y-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -1383,7 +1418,8 @@
         elves: document.getElementById('section-elves'),
         assistant: document.getElementById('section-assistant'),
         village: document.getElementById('section-village'),
-        game: document.getElementById('section-game')
+        game: document.getElementById('section-game'),
+        security: document.getElementById('section-security'), detective: document.getElementById('section-detective'), escape: document.getElementById('section-escape')
       };
 
       const statusText = document.getElementById('statusText');
@@ -2025,7 +2061,7 @@
       document.addEventListener('visibilitychange', () => document.body.classList.toggle('is-paused', document.hidden));
 
       // Section transition: old section crossfades out as the new one slides in. The swap itself stays synchronous.
-      const sectionOrder = ['menu', 'workshop', 'elves', 'assistant', 'village', 'game'];
+      const sectionOrder = ['menu', 'workshop', 'elves', 'assistant', 'village', 'game', 'security', 'detective'];
       const reduceMotionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
       let currentSectionName = null;
       let ghostEl = null;
@@ -6276,5 +6312,45 @@
       loop();
     })();
   </script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const cases=[
+['The locked workshop','AUTH elf-admin FAILED × 42\nAUTH elf-admin SUCCESS\nSOURCE unfamiliar workstation','Password guessing','Disable affected session and reset credentials','Repeated failures followed by success suggest a compromised account.'],
+['The suspicious letter','FROM santa-support@unknown.example\nSUBJECT Urgent password verification\nLINK unfamiliar sign-in page','Phishing','Quarantine message and report it','An unexpected credential request from an unfamiliar sender is a phishing warning.'],
+['The missing toy plans','FILE toy-plans.zip\nTRANSFER 2.4 GB to unapproved destination\nUSER wrapping-service','Data exfiltration','Block transfer and investigate the account','An unusual outbound transfer of sensitive files suggests data theft.'],
+['The frozen conveyor','FILES renamed *.locked\nBACKUP access denied\nMESSAGE payment demanded','Ransomware','Isolate affected machine and preserve evidence','Mass file renaming and a ransom demand indicate ransomware.'],
+['The overloaded sleigh portal','HTTP requests: 85,000/min\nSOURCE many unrelated addresses\nCPU 99% | legitimate requests timing out','Distributed denial of service','Enable traffic filtering and rate limiting','Distributed traffic flooding is disrupting availability.'],
+['The wandering guest','NETWORK guest-wifi\nDESTINATION payroll-server\nFIREWALL unexpected ALLOW','Network segmentation failure','Block guest access to internal servers','Guest devices should not have access to sensitive internal systems.']
+];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+let deck=[],idx=0,lives=3,score=0,stage=0,locked=false,best=0;try{best=Number(localStorage.getItem('northpole-soc-best'))||0}catch{} $('socBest').textContent=best;
+function stats(){ $('socCase').textContent=deck.length?Math.min(idx+1,6)+'/6':'—';$('socLives').textContent=lives+'/3';$('socScore').textContent=score; }
+function finish(){locked=true;$('socChoices').replaceChildren();$('socNext').classList.add('hidden');$('socStart').classList.remove('hidden');$('socBrief').textContent=lives?'Shift complete':'Workshop compromised — shift failed';$('socLogs').textContent='Cases secured: '+score+'/6';$('socQuestion').textContent='';if(score>best){best=score;try{localStorage.setItem('northpole-soc-best',best)}catch{} $('socBest').textContent=best;}stats();}
+function render(){if(idx>=6||lives<=0){finish();return;}locked=false;stats();const c=deck[idx];$('socBrief').textContent=c[0];$('socLogs').textContent=c[1];$('socQuestion').textContent=stage?'Choose the safest immediate response:':'Identify the most likely incident:';$('socFeedback').textContent='';$('socNext').classList.add('hidden');$('socChoices').replaceChildren();const col=stage?3:2;const options=shuffle([c[col],...shuffle(cases.filter(x=>x!==c)).slice(0,3).map(x=>x[col])]);for(const option of options){const b=document.createElement('button');b.type='button';b.className='spring-card rounded-xl p-4 text-left text-sm font-semibold';b.textContent=option;b.onclick=()=>{if(locked)return;locked=true;const correct=option===c[col];if(!correct)lives--;for(const el of $('socChoices').children){el.disabled=true;if(el.textContent===c[col])el.style.borderColor='#34d399';}if(!correct)b.style.borderColor='#fb7185';$('socFeedback').textContent=(correct?'Correct. ':'Incorrect. Correct answer: '+c[col]+'. ')+c[4];if(stage&&correct)score++;stats();$('socNext').textContent=lives<=0?'View result':stage?'Next case →':'Choose response →';$('socNext').classList.remove('hidden');};$('socChoices').append(b);}}
+$('socNext').onclick=()=>{if(lives<=0){finish();return;}if(stage){idx++;stage=0;}else stage=1;render();};$('socStart').onclick=()=>{deck=shuffle(cases);idx=0;lives=3;score=0;stage=0;$('socStart').classList.add('hidden');render();};$('socBrief').textContent='Awaiting your first shift';$('socLogs').textContent='SYSTEM READY • Start a shift to receive your first incident.';stats();
+})();
+</script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id), suspects=[['Tinsel','🧝','Toy engineer','blue'],['Holly','🧣','Dispatch clerk','red'],['Pepper','🧤','Stable keeper','green'],['Frost','🧑‍🔧','Sleigh mechanic','silver']];
+const rooms=['Archive','Dispatch office','Stable','Repair bay'];
+let culprit=0, moves=6, notes=[], active=false, solved=0, alibis=[];try{solved=Number(localStorage.getItem('northpole-detective-solved'))||0}catch{};
+const btn=(label,sub,fn)=>{const b=document.createElement('button');b.type='button';b.className='spring-card rounded-xl p-3 text-left';const t=document.createElement('strong');t.textContent=label;const p=document.createElement('div');p.className='text-xs text-slate-300 mt-1';p.textContent=sub;b.append(t,p);b.onclick=()=>{if(!active||!moves)return;b.disabled=true;b.style.opacity='.45';fn();};return b;};
+function options(){for(const id of ['detProof1','detProof2']){const el=$(id),old=el.value;el.replaceChildren(new Option('Choose evidence…',''));notes.forEach(n=>el.add(new Option(n.title,n.id)));el.value=old;} }
+function record(id,title,body){moves--;notes.push({id,title,body});const box=document.createElement('article');box.className='rounded-xl bg-slate-950/80 border border-slate-700 p-3';const h=document.createElement('strong');h.className='text-amber-200 text-sm';h.textContent=title;const p=document.createElement('p');p.className='text-sm text-slate-200 mt-1';p.textContent=body;box.append(h,p);$('detNotes').append(box);$('detMoves').textContent=moves;$('detCount').textContent=notes.length;options();if(!moves){document.querySelectorAll('#detSuspects button,#detPlaces button').forEach(b=>b.disabled=true);$('detResult').textContent='Time is up. File your accusation using the evidence you collected.';}}
+function start(){culprit=Math.floor(Math.random()*4);alibis=[...rooms].sort(()=>Math.random()-.5);moves=6;notes=[];active=true;$('detMoves').textContent=6;$('detCount').textContent=0;$('detResult').textContent='';$('detPlay').classList.remove('hidden');$('detStart').classList.add('hidden');for(const id of ['detSuspects','detPlaces','detNotes'])$(id).replaceChildren();$('detAccuse').replaceChildren(new Option('Choose suspect…',''));suspects.forEach((s,i)=>{$('detAccuse').add(new Option(s[0],String(i)));$('detSuspects').append(btn(s[1]+' '+s[0],s[2]+' • '+s[3]+' uniform trim',()=>record('interview'+i,'Interview: '+s[0],'“I was in the '+alibis[i]+' from 21:30 until 21:50. I never entered the vault.”')));});
+const searches=[['access','📋 Door records','Check independent alibis',()=> 'Verified room attendance at 21:40: '+suspects.map((s,i)=>s[0]+': '+(i===culprit?'absent from '+alibis[i]:alibis[i]+' (confirmed)')).join('; ')+'.'],['fiber','🧵 Vault examination','Inspect the damaged lock',()=> 'A fresh '+suspects[culprit][3]+' uniform thread is caught inside the broken vault latch. Each suspect wears a different trim colour.'],['camera','📷 Camera room','Review corridor footage',()=> 'The vault camera was obscured at 21:39. A figure passed the corridor, but their face and clothing cannot be identified.'],['desk','📦 Packing station','Search abandoned parcels',()=> 'A discarded empty envelope reads “Sleigh plans”. No fingerprints or identifying marks remain.']];searches.forEach(([id,title,sub,body])=>$('detPlaces').append(btn(title,sub,()=>record(id,title,body()))));options();}
+$('detSubmit').onclick=()=>{if(!active)return;const who=$('detAccuse').value,a=$('detProof1').value,b=$('detProof2').value;if(who===''||!a||!b||a===b){$('detResult').textContent='Choose a suspect and two different collected clues.';return;}active=false;const correct=Number(who)===culprit&&[a,b].includes('access')&&[a,b].includes('fiber');if(correct){solved++;try{localStorage.setItem('northpole-detective-solved',solved)}catch{};$('detBest').textContent=solved;}$('detResult').textContent=(correct?'CASE SOLVED — Christmas is saved!':'CASE FAILED — accusation incorrect or insufficiently supported.')+'\nThe culprit was '+suspects[culprit][0]+'. The door records disproved their alibi and the matching thread linked them to the vault. '+(correct?'Both independent clues were submitted.':'A correct suspect alone is not enough.');$('detPlay').classList.add('hidden');$('detStart').textContent='Open another case';$('detStart').classList.remove('hidden');};$('detStart').onclick=start;$('detBest').textContent=solved;
+})();
+</script>
+<script>
+(()=>{const $=id=>document.getElementById(id);let stage=0,lives=5,deadline=0,active=false,timer,code,word,shift,host,clues=[];const words=['FROST','HOLLY','BELLS','SLEIGH','TINSEL','CANDY'];const rnd=n=>Math.floor(Math.random()*n);const encode=(w,k)=>[...w].map(c=>String.fromCharCode(65+(c.charCodeAt(0)-65+k)%26)).join('');
+function stats(){let t=Math.max(0,Math.ceil((deadline-Date.now())/1000));$('escTime').textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');$('escLives').textContent=lives;$('escLocks').textContent=stage+'/3';if(active&&!t)finish(false,'Backup power exhausted.');}
+function finish(win,msg){active=false;clearInterval(timer);$('escPlay').classList.add('hidden');$('escStart').classList.remove('hidden');$('escStart').textContent='Try another room';$('escResult').textContent=(win?'ESCAPED — ':'LOCKDOWN — ')+msg;}
+function puzzle(){const titles=['01 • Cabinet keypad','02 • Encrypted recovery token','03 • Emergency firewall'];const prompts=['Enter the four-digit cabinet PIN. Combine the two records in your notebook.','Decode the recovery token using the cipher instructions. Enter the original word.','The exit controller must be reachable only from the authorised maintenance host. Enter its exact IPv4 address from the network records.'];$('escTitle').textContent=titles[stage];$('escPrompt').textContent=prompts[stage];$('escInput').value='';$('escInput').maxLength=stage===0?4:stage===1?12:15;$('escInput').inputMode=stage===0?'numeric':'text';$('escFeedback').textContent='';}
+function start(){clearInterval(timer);stage=0;lives=5;active=true;deadline=Date.now()+300000;code=String(1000+rnd(9000));word=words[rnd(words.length)];shift=1+rnd(5);host=20+rnd(180);clues=[['🗄️ Cabinet label','First two PIN digits: '+code.slice(0,2),0],['📋 Maintenance clipboard','Last two PIN digits: '+code.slice(2),0],['💻 Recovery terminal','Encrypted token: '+encode(word,shift),1],['📘 Cipher handbook','Caesar cipher: encryption shifts letters forward by '+shift+'. To decrypt, shift backward by the same amount; wrap A to Z.',1],['🌐 Network diagram','Maintenance subnet: 10.25.8.0/24. Guest subnet: 10.25.9.0/24.',2],['🪪 Access register','Authorised maintenance workstation: host number '+host+' on the maintenance subnet. Guest devices are not authorised.',2]];$('escNotes').replaceChildren();$('escObjects').replaceChildren();clues.forEach(([name,body,lock],i)=>{let b=document.createElement('button');b.type='button';b.className='spring-card rounded-xl p-4 text-left text-sm font-bold';b.textContent=name;b.onclick=()=>{if(!active)return;if(stage<lock){$('escFeedback').textContent='This compartment is locked. Solve the current lock first.';return;}if(document.getElementById('escNote'+i))return;let p=document.createElement('p');p.id='escNote'+i;p.className='border-b border-slate-700 pb-2 text-slate-200';p.textContent=name+': '+body;$('escNotes').append(p);b.style.borderColor='#34d399';};$('escObjects').append(b);});$('escResult').textContent='';$('escStart').classList.add('hidden');$('escPlay').classList.remove('hidden');puzzle();stats();timer=setInterval(stats,250);}
+$('escForm').addEventListener('submit',e=>{e.preventDefault();if(!active)return;if(Date.now()>=deadline){stats();return;}let expected=[code,word,'10.25.8.'+host][stage];if($('escInput').value.trim().toUpperCase()!==expected){lives--;stats();if(!lives){finish(false,'Too many incorrect unlock attempts.');return;}$('escFeedback').textContent='Incorrect solution. One attempt lost.';return;}stage++;stats();if(stage===3){finish(true,'All three locks cleared. Emergency exit restored.');return;}puzzle();$('escFeedback').textContent='Lock cleared. New evidence compartments are accessible.';});$('escStart').onclick=start;})();
+</script>
 </body>
 </html>
